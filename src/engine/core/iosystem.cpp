@@ -258,7 +258,7 @@ int process_input(DescriptorData *t) {
                                         {
                                         mssp_start(t);
                                         //printf("VMUD %s MSSP start %s. Online %i\n", ptime(), t->host, total_players);
-                                        printf("%s MSSP start %s [%s]\n", ptime(), t->host, hostname(t->host));
+                                        printf("%s ZerkaloMUD: MSSP start %s [%s]\n", ptime(), t->host, hostname(t->host));
 					break;
 					}
 
