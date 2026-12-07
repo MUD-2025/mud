@@ -322,6 +322,8 @@ extern char *greetings;
 extern struct show_struct show_fields[];
 extern char *name_rules;
 
+extern int prool_port;
+
 void DeletePcByHimself(const char *name);
 
 // prool finctions
@@ -2408,7 +2410,8 @@ void nanny(DescriptorData *d, char *argument) {
 	switch (d->state) {
 		case EConState::kInit:
 			// just connected
-		iosystem::write_to_output("Virtustan MUD\r\n\r\n", d);
+		//printf("prool debug port %i\r\n", prool_port);
+		iosystem::write_to_output("Zerkalo MUD\r\n\r\n", d);
 
 		time(&current_time);
 		snprintf(prool_buf, PROOL_LEN, "Server time %s your IP %s\r\n\r\n", strtime(current_time), d->host);

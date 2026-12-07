@@ -192,6 +192,7 @@ extern const char* revision;
 char *ptime(void);
 void prool_make_www (int players);
 const char mssp_will[] = {(char) IAC, (char) WILL, (char) MSSP, '\0'};
+int prool_port;
 
 int count_mxp_tags(const int bMXP, const char *txt, int length) {
 	char c;
@@ -635,6 +636,7 @@ int main_function(int argc, char **argv) {
 	plant_magic(arg);
 
 	port = DFLT_PORT;
+	prool_port=port;
 	dir = "lib";
 
 
@@ -707,7 +709,7 @@ int main_function(int argc, char **argv) {
 		} else if ((port = atoi(argv[pos])) <= 1024) {
 			printf("SYSERR: Illegal port number %d.\r\n", port);
 			exit(1);
-		}
+		} else prool_port=port;
 	}
 
 	/*

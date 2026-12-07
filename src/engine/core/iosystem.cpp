@@ -1284,10 +1284,9 @@ const char mssp_str[] = {IAC,SB,MSSP,
 #endif
 
 sprintf(buf,
-"%c%c%c%cPLAYERS%c%i%cNAME%cVirtustan MUD%cUPTIME%c%li%cCRAWL DELAY%c-1\
+"%c%c%c%cPLAYERS%c%i%cNAME%cZerkalo MUD%cUPTIME%c%li%cCRAWL DELAY%c-1\
 %cHOSTNAME%cvirtustan.net\
-%cPORT%c3000\
-%cPORT%c3001\
+%cPORT%c4000\
 %cCODEBASE%cCircleMUD\
 %cCONTACT%cproolix@gmail.com\
 %cCREATED%c2007\
@@ -1295,7 +1294,7 @@ sprintf(buf,
 %cLANGUAGE%crussian\
 %cLOCATION%cEurope\
 %cMINIMUM AGE%c0\
-%cWEBSITE%chttp://virtustan.net\
+%cWEBSITE%chttps://virtustan.net\
 %cFAMILY%cDikuMUD\
 %cAREAS%c%i\
 %cMOBILES%c%i\
@@ -1310,23 +1309,21 @@ sprintf(buf,
 %cMXP%c0\
 %cPUEBLO%c0\
 %cGMCP%c0\
-%cMSDP%c0\
+%cMSDP%c1\
 %cHIRING BUILDERS%c1\
 %cHIRING CODERS%c1\
 %cPLAYER CLANS%c1\
-%cWORLD ORIGINALITY%c1\
 %cGENRE%cFantasy\
 %cGAMESYSTEM%cCustom\
 %cLEVELS%c30\
 %cVT100%c0\
 %cPAY TO PLAY%c0\
 %cPAY FOR PERKS%c0\
-%cINTERMUD%c0\
 %cXTERM 256 COLORS%c0\
 %cXTERM TRUE COLORS%c0\
 %cUTF-8%c1\
-%cCHARSET%cUTF-8%ckoi8-ru%ccp1251\
-%cREFERRAL%ctbamud.com:4000%ctbamud.com:9091\
+%cCHARSET%cUTF-8%cKOI8-R%cCP1251\
+%cREFERRAL%ctbamud.com 4000%ctbamud.com 9091\
 %c%c",
 IAC,SB,MSSP,MSSP_VAR,MSSP_VAL,total_players,MSSP_VAR,MSSP_VAL,MSSP_VAR,MSSP_VAL,(long int)prool_boot_time,
 MSSP_VAR,MSSP_VAL,
@@ -1341,13 +1338,10 @@ MSSP_VAR,MSSP_VAL,
 MSSP_VAR,MSSP_VAL,
 MSSP_VAR,MSSP_VAL,
 MSSP_VAR,MSSP_VAL,
-MSSP_VAR,MSSP_VAL,
-MSSP_VAR,MSSP_VAL,0 /*top_of_zone_table + 1 */ /*statistic_zones*/,
-MSSP_VAR,MSSP_VAL,0 /*top_of_mobt + 1*/ /*statistic_mobs*/,
-MSSP_VAR,MSSP_VAL,0 /*top_of_objt + 1*/ /*statistic_objs*/,
-MSSP_VAR,MSSP_VAL,0 /*top_of_world + 1*/ /*statistic_rooms*/,
-MSSP_VAR,MSSP_VAL,
-MSSP_VAR,MSSP_VAL,
+MSSP_VAR,MSSP_VAL,1009 /*top_of_zone_table + 1 */ /*statistic_zones*/,
+MSSP_VAR,MSSP_VAL,21413 /*top_of_mobt + 1*/ /*statistic_mobs*/,
+MSSP_VAR,MSSP_VAL,23195 /*top_of_objt + 1*/ /*statistic_objs*/,
+MSSP_VAR,MSSP_VAL,78860 /*top_of_world + 1*/ /*statistic_rooms*/,
 MSSP_VAR,MSSP_VAL,
 MSSP_VAR,MSSP_VAL,
 MSSP_VAR,MSSP_VAL,
