@@ -20,7 +20,7 @@ const char* build_datetime = __DATE__ " " __TIME__;
 
 void show_code_date(CharData *ch)
 {
-	SendMsgToChar(ch, "MUD Bylins+Prool, build time  %s, commit %s\nhttps://github.com/MUD-2025/mud\n", build_datetime, revision);
+	SendMsgToChar(ch, "MUD Bylins+Prool, build time  %s, commit %s\nhttps://github.com/MUD-2025/mud branch prool\n", build_datetime, revision);
 }
 
 void log_code_date()

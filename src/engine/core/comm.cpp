@@ -717,7 +717,7 @@ int main_function(int argc, char **argv) {
 	 * in the log if stderr is redirected to a file.
 	 */
 	//printf("[%s] %s\r\n", utils::NowTs().c_str(), circlemud_version);
-	printf("Byliny, modif. by prool, CHIMERA version\r\nhttps://github.com/MUD-2025/mud\r\n");
+	printf("Byliny, modif. by prool, CHIMERA version\r\nhttps://github.com/MUD-2025/mud branch prool\r\n");
 	printf("[%s] %s\r\n", utils::NowTs().c_str(), DG_SCRIPT_VERSION);
 	if (getcwd(cwd, sizeof(cwd))) {};
 	printf("[%s] Current directory '%s' using '%s' as data directory.\r\n", utils::NowTs().c_str(), cwd, dir);
